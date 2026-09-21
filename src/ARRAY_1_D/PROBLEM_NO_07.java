@@ -6,7 +6,7 @@ import java.util.List;
 public class PROBLEM_NO_07 {
     public static void main(String [] args){
         int left=1;
-        int right=10000;
+        int right=22;
         int number=3;
 //        System.out.println(Self_Dividing_Number(left, right));
 //        System.out.println(Self_Divide_Number_approach_01(left,right));
