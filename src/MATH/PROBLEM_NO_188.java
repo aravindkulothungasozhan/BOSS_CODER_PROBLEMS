@@ -3,12 +3,12 @@ package MATH;
 import java.util.HashMap;
 import java.util.Map;
 
-public class PROBLEM_NO_186 {
+public class PROBLEM_NO_188 {
     public static void main(String [] args){
         int []nums_1 = {1,2,3,1,1,3};
         int []nums_2={1,1,1,1};
         int [] nums_3={1,2,3};
-        PROBLEM_NO_186 obj=new PROBLEM_NO_186();
+        PROBLEM_NO_188 obj=new PROBLEM_NO_188();
 
         System.out.println(obj.NumIdentialPair_Approach_01(nums_1));
         System.out.println(obj.NumIdentialPair_Approach_02(nums_1));
