@@ -22,18 +22,16 @@ public class PROBLEM_NO_186 {
         }
         return gcd(min,max);
     }
-    public static int gcd(int max, int min){
-        while(max!=0){
-            int temp=max;
-            max=max%min;
-            min=temp;
+    public static int gcd(int a, int b){
+        while(b!=0){
+            int temp=b;
+            b=a%b;
+            a=temp;
         }
-        return min;
+        return a;
     }
 
-//   public int findGCD_Approach_02(int []nums){
-//
-//   }
+
 }
 
 
