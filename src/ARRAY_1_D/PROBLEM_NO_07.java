@@ -8,10 +8,10 @@ public class PROBLEM_NO_07 {
         int left=1;
         int right=22;
         int number=3;
-//        System.out.println(Self_Dividing_Number(left, right));
-//        System.out.println(Self_Divide_Number_approach_01(left,right));
-//        System.out.println(Perfect_Number_approach_02(number));
-//        System.out.println(Perfect_Number_Range_approach_03(left,right));
+       System.out.println(Self_Dividing_Number(left, right));
+       System.out.println(Self_Divide_Number_approach_01(left,right));
+        System.out.println(Perfect_Number_approach_02(number));
+       System.out.println(Perfect_Number_Range_approach_03(left,right));
         System.out.println(Perfect_Number_approach_04(number));
     }
     public static List<Integer>Self_Dividing_Number(int left, int right){
